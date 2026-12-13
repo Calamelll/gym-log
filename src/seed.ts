@@ -136,4 +136,10 @@ export const seedSessions = (): Session[] => [
     ['db-curl', 'DB Curl', 'lbs', same(15, [10, 10, 10])],
     ['db-overhead-triceps-ext', 'DB Overhead Triceps Ext', 'lbs', same(25, [10, 7, 6])],
   ], ['จักรยาน', 10, '']),
+  session('2026-12-12', 'LA', [
+    ['smith-squat', 'Smith Squat', 'kg_side', same(15, [6, 6, 6, 6]), 'rest 2 min each set'],
+    ['smith-good-morning', 'Smith Good Morning', 'kg_side', same(10, [7, 8, 8])],
+    ['db-bulgarian-split-squat', 'DB Bulgarian Split Squat', 'lbs', same(10, [8, 8, 8])],
+    ['smith-calf-raise', 'Smith Calf Raise', 'kg_side', same(15, [12, 12, 12]), 'จดไว้ 15kg'],
+  ], ['จักรยาน', 10, '']),
 ]
